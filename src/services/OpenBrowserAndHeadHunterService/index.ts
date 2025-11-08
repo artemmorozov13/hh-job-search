@@ -1,0 +1,1 @@
+export { openBrowserAndHeadHunter } from "./scripts/OpenBrowserAndHeadHunterService";

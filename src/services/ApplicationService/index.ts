@@ -1,0 +1,1 @@
+export { processVacancyApplication } from "./scripts/processApplication";

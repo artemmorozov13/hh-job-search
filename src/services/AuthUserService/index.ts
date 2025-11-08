@@ -1,0 +1,1 @@
+export { authUserWithOptions } from "./scripts/authUserWithOptions";
